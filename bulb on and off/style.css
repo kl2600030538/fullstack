@@ -1,0 +1,37 @@
+body {
+    background-color: lightblue;
+    font-family: Arial;
+    text-align: center;
+}
+
+h1 {
+    color: darkblue;
+    margin-top: 40px;
+}
+
+.container {
+    margin-top: 50px;
+}
+
+button {
+    padding: 12px 30px;
+    font-size: 18px;
+    margin: 10px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:first-of-type {
+    background-color: green;
+    color: white;
+}
+
+button:last-of-type {
+    background-color: red;
+    color: white;
+}
+
+button:hover {
+    opacity: 0.8;
+}
